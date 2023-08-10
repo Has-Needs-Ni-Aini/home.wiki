@@ -1,4 +1,4 @@
-# Empowering Individuals and Communities
+# Introduction
 
 ## The Has-Needs system 
 A groundbreaking platform that empowers individuals, communities, and organizations to take control of their interactions, resources, and recovery. Built on the principles of self-sovereign identity, location-based relevance, and blockchain technology, our system redefines the way we respond to crises, engage in commerce, and interact as citizens. With a strong focus on privacy, security, and collaboration, the Has-Needs system offers a comprehensive solution that puts individuals at the heart of their own empowerment.
