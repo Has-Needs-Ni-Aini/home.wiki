@@ -33,7 +33,7 @@ HISTORY
 * USAF Combat Radar Trainer
 
 
-The graphic below describes the sphere of personal effect.
+**The footer graphic describes one's sphere of personal effect**
 
 Within the personal sphere is a constant flux of needs and resources that interoperate at various levels.
 
