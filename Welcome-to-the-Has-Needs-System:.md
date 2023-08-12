@@ -6,7 +6,7 @@ Now imagine the world as we all thought it was, and how it logically feels 'righ
 
 What if we each had a list of interactions, like a receipt for everything we did, or accomplished, exchanged for value, wrote, drew, or said? This list would need to be completely private to you such that your 'basic' persona is still external to the 'inner core' of your wallet address and location. These most sacred datapoints are not discoverable, but they guide everyone's experience.
 
-Who is better able to describe their needs?
+Who is better able to describe what a family or a community needs?
 
 <img src="https://github.com/Has-Needs-Ni-Aini/home/assets/1240107/e68601ad-9c96-4642-979a-df524dc41e40" alt="Helpful Aid professional" height="400" />&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/Has-Needs-Ni-Aini/home/assets/1240107/f3a3568c-c988-492c-93d1-8e4f7e3f431e" alt="Professional human expert" height="400" />
