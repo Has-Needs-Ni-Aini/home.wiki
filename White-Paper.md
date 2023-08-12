@@ -1,5 +1,10 @@
 # Empowering Individuals and Communities with Has-Needs
 
+
+Pivotal Technology [Shinkai Protocol](https://t.co/teSo6ldqyT)
+
+
+
 Table of Contents:
 
 Introduction
