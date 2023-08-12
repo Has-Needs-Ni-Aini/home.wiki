@@ -6,6 +6,12 @@ Now imagine the world as we all thought it was, and how it logically feels 'righ
 
 What if we each had a list of interactions, like a receipt for everything we did, or accomplished, exchanged for value, wrote, drew, or said? This list would need to be completely private to you such that your 'basic' persona is still external to the 'inner core' of your wallet address and location. These most sacred datapoints are not discoverable, but they guide everyone's experience.
 
+Who is better able to describe their needs?
+
+<img src="https://github.com/Has-Needs-Ni-Aini/home/assets/1240107/e68601ad-9c96-4642-979a-df524dc41e40" alt="Helpful Aid professional" height="400" />&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/Has-Needs-Ni-Aini/home/assets/1240107/f3a3568c-c988-492c-93d1-8e4f7e3f431e" alt="Professional human expert" height="400" />
+
+
 As a persona with a protected 'inner core' any number of additional persona's can be created that reference the same base data. You would be able to verify the truth of what you said in different environments, and participate in the verification of everyone else's truth, as a basic function of the system. The personal chain that records all these interactions must be verifiable through a public interaction to create a "state of the graph" consensus model, where everyone agrees to the same truth or it isn't considered reliable.
 
 When anyone is offline or the networks are down, a handset to handset mesh networking protocol ensures that enough information is shared to then reconstruct and verify with everyone else once the network does reappear. It's as safe as you can get, considering that anyone with falsified information must then have everything up to that point considered unreliable, forcing the owner of that chain to essentially start from scratch. This would make any interactions difficult because of having to explain why their chain is "short". Most people would have a filter that drops off anyone with flags like that.
