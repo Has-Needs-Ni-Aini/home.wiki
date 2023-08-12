@@ -22,3 +22,8 @@ Furthermore, our platform facilitates encrypted civic interactions, fostering tr
 
 ## Conclusion:
 Join us in shaping a future where individuals and communities have the power to determine their own destinies. The Has-Needs system is a testament to the potential of blockchain technology, empowering individuals, revolutionizing commerce, and fostering collaboration. Experience the transformative power of self-sovereign identity, location-based relevance, and secure personal chains. Together, let's build a world where empowerment, trust, and resilience are at the heart of our interactions, and where individuals and communities thrive.
+
+Empowered with self generated resource maps, the sovereign person is finally able to interact, conduct commerce, and have an appropriate relationship with their governance.
+
+
+<img src="https://github.com/Has-Needs-Ni-Aini/home/assets/1240107/97ff28c0-4f26-4764-a7d1-f7f2b7cb7ca5" alt="UNMDG interface for World Wind" width="600"/>
