@@ -1,4 +1,4 @@
-# Empowering Individuals and Communities with Has-Needs
+# Sovereign community technology - Has-Needs (Ni-Aini)
 
 
 Pivotal Technology [Shinkai Protocol](https://t.co/teSo6ldqyT)
