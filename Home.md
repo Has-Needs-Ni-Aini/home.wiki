@@ -20,14 +20,21 @@ FRIENDS AND ALLIES
 
 HISTORY
 
-Crisis Mapping from 2010
-Standby Taskforce
-Crisis Commons
-Open Crisis
-IBM
-Globe-based GIS UX design
-Environmental Sport Inventor
-Ruckus Society Trainer
-All environment technical rescue Trainer
-Prehospital medicine
-USAF Combat Radar Trainer
+* Crisis Mapping from 2010
+* Standby Taskforce
+* Crisis Commons
+* Open Crisis
+* IBM
+* Globe-based GIS UX design
+* Environmental Sport Inventor
+* Ruckus Society Trainer
+* All environment technical rescue Trainer
+* Prehospital medicine
+* USAF Combat Radar Trainer
+
+
+The graphic below describes the sphere of personal effect.
+
+Within the personal sphere is a constant flux of needs and resources that interoperate at various levels.
+
+The healthy individual and therefore community thrives when every individual has inherent value and is able to 'give and take' with a community of proximity. Has-Needs embodies the interactive relationship and thereby facilitates value exchange for sovereign beings. This 'small' function is the central key of typical daily existence, which is exaggerated in times of crisis.
