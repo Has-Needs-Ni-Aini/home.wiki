@@ -18,19 +18,32 @@ FRIENDS AND ALLIES
 [Elva](https://elva.org/)
 
 
-HISTORY
+**OMDESIGN** CURRICULUM VITAE
 
-* Crisis Mapping from 2010
-* Standby Taskforce
-* Crisis Commons
-* Open Crisis
-* IBM
-* Globe-based GIS UX design
-* Environmental Sport Inventor
+* Trauma mitigating disaster response chain designer
+* Amazon Blink hardware accessibility developer
+* Amazon Accessible Technology Hackathon winner
+* Amazon Blink Cameras for the Blind project
+* Amazon Certified Inclusive Ambassador
+* Co-Founder Blink Accessibility Guild
+* Amazon Disaster Mapper Volunteer
+* Crisis Commons - volunteer
+* Harvard Humanitarian Initiative field training
+* Open Crisis - ideation
+* IBM Information Designer
+* Standby Taskforce founding member
+* Presidential Volunteerism Awardee
+* 2010 Haiti Earthquake Crisis Mapping - continuing
+* Aboriginal Rights Defender
+* WTO Seattle and Melbourne AU
 * Ruckus Society Trainer
+* Designed Globe-based UX paradigm
+* Invented Environmental Sport and gear 
 * All environment technical rescue Trainer
 * Prehospital medicine
 * USAF Combat Radar Trainer
+* Greenpeace Outreach and Direct Action
+* 1986 Apartheid divestment campaign
 
 
 **The footer graphic describes one's sphere of personal effect**
